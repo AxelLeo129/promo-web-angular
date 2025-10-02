@@ -1,0 +1,73 @@
+<div class="img">
+    <img src="https://firebasestorage.googleapis.com/v0/b/cementos-progreso2025.firebasestorage.app/o/Logos%2FLogo125%20An%CC%83os3.svg?alt=media&token=1adb479c-bf63-46b9-81d7-bd8b3db41c03" alt="Logo 125 años">
+</div>
+
+
+
+<!-- Logo flotante temporal -->
+<!-- <a class="logo-movil-fijo" href="#">
+  <img src="https://firebasestorage.googleapis.com/v0/b/cementos-progreso2025.firebasestorage.app/o/Logos%2FLogo125An%CC%83os2.svg?alt=media&token=54559479-89b1-449e-b425-a202641ca1ed" alt="Mi Logo móvil" />
+</a> -->
+
+<!--//Banner Principal-->
+<section class="banner-principal">
+  <div class="content-container">
+    <div class="first-text">
+      <img src="https://firebasestorage.googleapis.com/v0/b/cementos-progreso2025.firebasestorage.app/o/Lines%2FL%C3%ADneadorada2.svg?alt=media&token=d91ca4af-d7f1-4ced-a680-a74ceb14b869" alt="" class="first-line" />
+      
+      <h1>Construye, <strong style="font-style: italic;" class="extra-bold">sueña</strong><br />y abre puertas</h1>
+
+      <img src="https://firebasestorage.googleapis.com/v0/b/cementos-progreso2025.firebasestorage.app/o/Lines%2FL%C3%ADneadorada1.svg?alt=media&token=dc2b57a0-37f5-425a-b0ee-00d7fb2a6eb2" alt="" class="first-line" />
+
+      <p>¡Gana motos, Smart TVs <br>y mucho más!</p>
+    </div>
+  </div>
+</section>
+
+
+
+<div class="contenedor-saco">
+  <img src="https://firebasestorage.googleapis.com/v0/b/cementos-progreso2025.firebasestorage.app/o/Icons%2FSteps%2FSACOTRANSPARENTE.png?alt=media&token=154e07a7-6d1d-449a-bbde-0c0c3ada4a39" alt="Saco de cemento" class="saco-cemento">
+</div>
+<section class="pasos">
+  <h1>
+    ¡Sigue estos pasos <strong class="extra-bold">para participar!</strong>
+  </h1>
+  <br><br><br>
+  <img src="https://firebasestorage.googleapis.com/v0/b/cementos-progreso2025.firebasestorage.app/o/Lines%2FL%C3%ADneadorada1.svg?alt=media&token=dc2b57a0-37f5-425a-b0ee-00d7fb2a6eb2" alt="" class="line-golden" />
+  <p class="subtitulo">
+    Si no ganas, <strong>completa tus datos</strong> para entrar a sorteos con más premios.
+  </p>
+  
+  <!-- 🟢 MÓVIL: Un paso visible con flechas laterales -->
+  <div class="carrusel-movil" *ngIf="esMovil">
+    <div class="flecha izquierda" (click)="cambiarPaso(-1)">&lt;</div>
+
+    <div class="paso">
+      <img [src]="pasos[indiceActual].numero" class="numero" alt="Número {{ pasos[indiceActual].id }}" />
+
+      <div class="cuadro">
+        <img
+          [src]="pasos[indiceActual].icono"
+          [alt]="pasos[indiceActual].alt"
+        />
+        <p [innerHTML]="pasos[indiceActual].texto"></p>
+      </div>
+    </div>
+
+    <div class="flecha derecha" (click)="cambiarPaso(1)">&gt;</div>
+  </div>
+
+  <!-- 🖥️ DESKTOP: Todos los pasos visibles -->
+  <div class="contenedor-pasos desktop" *ngIf="!esMovil">
+    <div class="paso" *ngFor="let paso of pasos">
+      <img [src]="paso.numero" class="numero" alt="Número {{ paso.id }}" />
+      <div class="cuadro">
+        <img [src]="paso.icono" [alt]="paso.alt" />
+        <p [innerHTML]="paso.texto"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<img src="assets/img/confeti/Conffeti.png" alt="Confetti" class="confetti-deco" />

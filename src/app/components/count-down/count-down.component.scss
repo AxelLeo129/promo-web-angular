@@ -1,0 +1,113 @@
+.countdown-wrapper {
+  background-image: url('https://firebasestorage.googleapis.com/v0/b/cementos-progreso2025.firebasestorage.app/o/Backgrounds%2FFondoCuentaRegresiva.png?alt=media&token=8a76f1f8-a3da-4a22-8921-7af79fa1b5ab');
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 5rem 1rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  margin-bottom: -5em;
+  @media(max-width: 830px){
+    margin-top: -5em;
+    margin-bottom: 2em;
+    background-image: url('../../../assets/img/backgrounds/movil/bolsitas.png');
+    height: 180vw;
+  }
+}
+
+.container {
+  margin-bottom: 50%;
+  max-width: 1000px;
+  width: 100%;
+  @media(max-width: 830px){
+    margin-bottom: 5em;
+  }
+}
+
+.countdown-wrapper h2 {
+  color: #00873E;
+  font-size: 3rem;
+  font-weight: 900;
+  margin-bottom: 0.5rem;
+}
+
+.countdown-wrapper p {
+  color: #1d1d1d;
+  font-size: 1.3rem;
+  margin-bottom: 3rem;
+}
+
+.countdown {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-bottom: 5em;
+}
+
+.box {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem 2rem;
+  box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  min-width: 120px;
+  transition: transform 0.2s;
+
+  strong {
+    font-family: 'Urbane', sans-serif;
+    font-weight: 300;
+    display: block;
+    font-size: 3rem;
+    font-weight: 900;
+    color: #00873E;
+  }
+
+  span {
+    font-family: 'Urbane', sans-serif;
+    font-weight: 600;
+    display: block;
+    margin-top: 0.5rem;
+    font-size: 1rem;
+    color: #00873E;
+    letter-spacing: 1px;
+  }
+
+  &:hover {
+    transform: scale(1.05);
+  }
+}
+
+//
+// Responsive para móviles
+//
+
+@media (max-width: 768px) {
+  .countdown-wrapper {
+    padding: 3rem 1rem;
+    background-position: center top;
+  }
+
+  .countdown-wrapper h2 {
+    font-size: 2rem;
+  }
+
+  .countdown-wrapper p {
+    font-size: 1rem;
+  }
+
+  .box {
+    width: 10%;
+    padding: 2%;
+
+    strong {
+      font-size: 2rem;
+    }
+
+    span {
+      font-size: 0.8rem;
+    }
+  }
+}

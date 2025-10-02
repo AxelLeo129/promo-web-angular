@@ -1,0 +1,63 @@
+/* You can add global styles to this file, and also import other style files */
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+/* =====================
+   FUENTES: Urbane
+====================== */
+@font-face {
+  font-family: 'Urbane';
+  src: url('assets/fonts/Urbane-Heavy.ttf');
+  font-weight: 900; /* Heavy */
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Urbane';
+  src: url('assets/fonts/Urbane-Bold.ttf');
+  font-weight: 700; /* Bold debería ser 700, no 500 */
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Urbane';
+  src: url('assets/fonts/Urbane-Medium.ttf');
+  font-weight: 500; /* Medium debería ser 500, no 900 */
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Urbane';
+  src: url('assets/fonts/Urbane-Light.ttf');
+  font-weight: 300; /* Light generalmente es 300 */
+  font-style: normal;
+}
+.extra-bold {
+    font-family: 'Urbane', sans-serif;
+    font-weight: 900; /* Heavy, bien relleno */
+    font-style: normal;
+  }
+  
+/* =====================
+   ESTILOS TIPOGRÁFICOS
+====================== */
+h1 {
+    font-family: 'Urbane';
+    font-size: clamp(2rem, 8vw, 5rem);
+    text-align: center;
+}
+
+h2 {
+    font-family: 'Urbane';
+    font-size: clamp(1.5rem, 4vw, 2.5rem);
+    text-align: center;
+}
+
+p {
+    font-family: 'Urbane';
+    font-size: clamp(1rem, 2.5vw, 1.5rem);
+    text-align: center;
+}

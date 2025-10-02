@@ -1,0 +1,134 @@
+.navbar a{
+  font-family: 'Urbane', sans-serif;
+}
+
+.header {
+  max-width: 100%; // 👈 Limita el ancho total
+  margin: 0 auto;     // 👈 Centra el contenido horizontalmente
+  padding: 2.5rem 5rem 2rem 5rem;      // 👈 Padding general seguro
+  box-sizing: border-box;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 30%;
+  z-index: 10;
+  gap: 15rem;
+  @media(max-width: 1800px){
+    gap: 8rem;
+  }
+}
+
+.logo img {
+  width: 20em;
+  margin-top: -5rem;
+  margin-bottom: -5rem;
+  @media(max-width: 1440px){
+   width: 15em; 
+   margin-top: -4em;
+   margin-bottom: -2.5em;
+  }
+}
+
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+}
+
+// Menú centrado
+.navbar {
+
+  ul {
+    display: flex;
+    gap: 5rem;
+    list-style: none;
+
+    li a {
+      color: green;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1rem;
+      letter-spacing: 4px;
+
+      &:hover {
+        border-bottom: 2px solid #007c33;
+      }
+    }
+  }
+}
+
+@media(max-width: 1430px){
+  .header{
+    padding: 2em 1em;
+  }  
+}
+
+/* ------------------- Responsive ------------------- */
+@media (max-width: 1300px) {
+  .logo img {
+    width: 10em;
+    margin-top: -9%;
+    margin-bottom: -9%;
+  }
+  .header{
+    right: 0;
+    padding: 0 2em 0 2em;
+  }
+  .menu-toggle {
+    display: block;
+    color: #007c33;
+  }
+
+  .navbar {
+    z-index: 999;
+    gap: 2em;
+    position: absolute;
+    top: 100%;
+    width: 80vw;
+    background-color:white;
+    backdrop-filter: blur(5px);
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    padding: 1rem 0; 
+    border-radius: 10px;
+
+    ul {
+      flex-direction: column;
+      width: 100%;
+      padding: 0;
+
+      li a {
+        display: block;
+        padding: 1rem;
+        text-align: center;
+        color: #00873E;
+
+        &:hover{
+          border-bottom: 2px solid #FFA500;
+        }
+      }
+    }
+
+    .icons {
+      display: flex;
+      gap: 1.5rem;
+      margin-top: 1rem;
+
+      fa-icon {
+        color: #00873E;
+        font-size: 1.4rem;
+      }
+    }
+  }
+
+  .navbar.abierto {
+    display: flex;
+  }
+}
+

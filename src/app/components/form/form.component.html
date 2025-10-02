@@ -1,0 +1,110 @@
+<div class="form-wrapper">
+  <!-- Moto y puerta -->
+  <div class="background-deco">
+    <img src="assets/img/icons/form/fondo.png" alt="Moto y Puerta" class="background-moto" />
+  </div>
+
+  <!-- Confetti -->
+  <img src="assets/img/confeti/Conffeti.png" alt="Confetti" class="confetti-deco" />
+
+  <!-- Cuadro blanco centrado -->
+  <div class="form-box-white">
+    
+    <!-- Texto a la izquierda -->
+    <div class="form-image">
+      <h2 class="form-title">¡Completa <br>tus datos<br> aquí!</h2>
+    </div>
+
+    <!-- Formulario a la derecha -->
+    <div class="form-content">
+      <img src="assets/img/icons/form/giftcard.png" alt="Gift Card" class="giftcard-deco" />
+
+      <app-loading [show]="loading"></app-loading>
+
+      <form [formGroup]="form" (ngSubmit)="submit()" class="form-container">
+
+        <label>Nombre</label>
+        <div class="input-group">
+          <img src="assets/img/icons/form/icons/NAME.svg" alt="Nombre">
+          <input type="text" formControlName="nombre" placeholder="Nombre">
+        </div>
+        <div *ngIf="form.get('nombre')?.touched && form.get('nombre')?.invalid" class="error-message">
+          <small *ngIf="form.get('nombre')?.errors?.['required']">El nombre es obligatorio.</small>
+          <small *ngIf="form.get('nombre')?.errors?.['minlength']">Mínimo 3 caracteres.</small>
+        </div>
+
+        <label>DUI</label>
+        <div class="input-group">
+          <img src="assets/img/icons/form/icons/ID.svg" alt="DUI">
+          <input type="number" formControlName="dui" placeholder="DUI">
+        </div>
+        <div *ngIf="form.get('dui')?.touched && form.get('dui')?.invalid" class="error-message">
+          <small *ngIf="form.get('dui')?.errors?.['required']">El DUI es obligatorio.</small>
+        </div>
+
+        <label>Teléfono</label>
+        <div class="input-group">
+          <img src="assets/img/icons/form/icons/TEL.svg" alt="Teléfono">
+          <span class="prefix">+503</span>
+          <input type="tel" formControlName="telefono" maxlength="8" placeholder="Teléfono">
+        </div>
+        <div *ngIf="form.get('telefono')?.touched && form.get('telefono')?.invalid" class="error-message">
+          <small *ngIf="form.get('telefono')?.errors?.['required']">El teléfono es obligatorio.</small>
+          <small *ngIf="form.get('telefono')?.errors?.['minlength']">Debe tener 8 dígitos.</small>
+        </div>
+
+        <label>Ferretería</label>
+        <div class="input-group">
+          <img src="assets/img/icons/form/icons/LUGAR.svg" alt="Ferretería">
+          <input type="text" placeholder="Ferretería" formControlName="ferreteria">
+        </div>
+        <div *ngIf="form.get('ferreteria')?.touched && form.get('ferreteria')?.invalid" class="error-message">
+          <small *ngIf="form.get('ferreteria')?.errors?.['required']">Este campo es obligatorio.</small>
+        </div>
+
+        <label>Número de Factura</label>
+        <div class="input-group">
+          <img src="assets/img/icons/form/icons/NAME.svg" alt="Factura">
+          <input type="text" placeholder="Número de Factura" formControlName="numeroDeFactura">
+        </div>
+        <div *ngIf="form.get('numeroDeFactura')?.touched && form.get('numeroDeFactura')?.invalid" class="error-message">
+          <small *ngIf="form.get('numeroDeFactura')?.errors?.['required']">Este campo es obligatorio.</small>
+        </div>
+
+        <button type="submit" [disabled]="form.invalid" [ngClass]="{ 'btn-success': form.valid }">ENVIAR</button>
+      </form>
+    </div>
+
+  </div>
+</div>
+
+<div class="background-deco">
+  <img src="assets/img/confeti/Conffeti.png" alt="Confetti" class="confetti-deco-movil" />
+  <img src="assets/img/icons/form/Fondo2.png" alt="Moto y Puerta" class="background-moto-movil" />
+</div>
+<img src="assets/img/confeti/Conffeti.png" alt="Confetti" class="confetti-deco-awards" />
+<section class="participate-section">
+  <h2 class="participate-title">
+    <strong>Sigue</strong> participando
+  </h2>
+  <p class="participate-subtitle">
+    para tener más oportunidades de ganar
+  </p>
+
+  <div class="participate-grid">
+    <div class="participate-item">
+      <img src="assets/img/participate/p3.png" alt="Celulares">
+      <p>Celulares</p>
+    </div>
+
+    <div class="participate-item">
+      <img src="assets/img/participate/p2.png" alt="Tarjetas de regalo">
+      <p>Tarjetas de regalo</p>
+    </div>
+
+    <div class="participate-item">
+      <img src="assets/img/participate/p1.png" alt="Kits de herramientas">
+      <p>Kits de <br>herramientas</p>
+    </div>
+  </div>
+</section>

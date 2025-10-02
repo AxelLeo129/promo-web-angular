@@ -1,0 +1,27 @@
+<header class="header">
+  <!-- Logo -->
+  <div class="logo">
+    <a routerLink="/" (click)="cerrarMenu('')">
+      <img src="../../../assets/img/logos/LOGO2.svg" alt="Logo Cementos" class="menugreen"/>
+    </a>
+  </div>
+
+  <!-- Menú hamburguesa -->
+  <button class="menu-toggle" (click)="toggleMenu()">
+    <fa-icon [icon]="faBars"></fa-icon>
+  </button>
+
+  <!-- Menú desplegable (links + íconos) -->
+  <nav class="navbar" [class.abierto]="menuAbierto">
+    <ul>
+      <li><a (click)="cerrarMenu('steps')">PASOS</a></li>
+      <li><a (click)="cerrarMenu('form')">DATOS</a></li>
+      <li><a (click)="cerrarMenu('awards')">PREMIOS</a></li>
+      <li><a (click)="cerrarMenu('counter')">SORTEOS</a></li>
+      <li><a href="assets/img/Bases.pdf" download="Bases">BASES</a></li>
+    </ul>
+
+    <!-- Íconos ahora dentro del menú -->
+  </nav>
+  
+</header>

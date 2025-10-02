@@ -1,0 +1,97 @@
+.banner-completo {
+  position: relative;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  overflow: hidden;
+  padding: 0;
+  margin: 0;
+
+  .banner-bg {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+  }
+
+  .confetti-banner {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 10;
+    pointer-events: none;
+  }
+
+  .banner-text {
+    align-items: center;
+    position: absolute;
+    z-index: 20;
+    font-family: 'Urbane', sans-serif;
+    padding: 10rem 0 0 0;
+    h2 {
+      text-align: left;
+      font-size: 5rem;
+      font-weight: 700;
+      color: #007d32;
+
+      strong {
+        font-weight: 900;
+      }
+      @media(max-width: 1710px){
+       font-size: 3.5em; 
+      }
+    }
+
+    p {
+      text-align: left;
+      margin-top: 1rem;
+      font-size: 3rem;
+      color: #333;
+      font-weight: 400;
+      @media(max-width: 1710px){
+        font-size: 1.5em;
+      }
+    }
+  }
+
+  &.banner-moto .banner-text {
+    top: 15em;
+    left: 5em;
+    text-align: left;
+    @media(max-width: 1710px){
+     left: 6em;   
+    }
+  }
+
+  &.banner-tv .banner-text {
+    bottom: 15em;
+    right: 1em;
+    text-align: right;
+    @media(max-width: 1710px){
+      top: 1%;
+      right: 6em;   
+     }
+
+    h2,
+    p {
+      color: white;
+    }
+  }
+}
+.background-movil{
+  display: none;
+}
+
+/* Responsive mobile y tablet */
+@media (max-width: 830px) {
+  .banner-completo {
+    display: none;
+  }
+  .background-movil{
+    display: block;
+    width: 100%;
+  }
+}
+

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_4" data-name="Layer 4" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 1000">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#linear-gradient);
+      }
+
+      .cls-2 {
+        fill: #fff;
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="500" y1="1077.99" x2="500" y2="-434.19" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#97813c"/>
+      <stop offset=".11" stop-color="#ffeb77"/>
+      <stop offset=".36" stop-color="#97813c"/>
+      <stop offset=".67" stop-color="#cfa739"/>
+      <stop offset="1" stop-color="#b38f26"/>
+    </linearGradient>
+  </defs>
+  <circle class="cls-1" cx="500" cy="500" r="500"/>
+  <path class="cls-2" d="M630.51,585.32c-24.89,4.91-59.04,61.47-59.04,61.47,0,0-43.68-1.43-113.26-70.27-70.15-69.42-70.16-111.21-70.16-111.21,0,0,56.19-34.74,60.83-59.68,4.64-24.94-31.99-191.37-83.3-205.1,0,0-105.66-17.17-129.24,144.28-30.54,209.12,243,486.02,457.23,452.4,161.19-25.29,142.89-130.76,142.89-130.76-14.26-51.16-181.08-86.02-205.97-81.12Z"/>
+</svg>
